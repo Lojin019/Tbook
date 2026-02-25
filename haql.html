@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>محافظة حقل</title>
+  <link rel="stylesheet" href="haql.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="../index.html" class="back-btn"><span>→</span> العودة للرئيسية</a>
+      <div class="nav-title">محافظة حقل</div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">منطقة تبوك</div>
+      <h1>محافظة حقل</h1>
+      <p>لؤلؤة الشمال — حيث تتعانق الجبال مع خليج العقبة</p>
+      <div class="hero-stats">
+        <div class="h-stat"><span id="counter-pop" data-target="40000">0</span><small>نسمة تقريباً</small></div>
+        <div class="h-stat"><span>30كم</span><small>من العقبة الأردنية</small></div>
+        <div class="h-stat"><span>3</span><small>دول مجاورة</small></div>
+      </div>
+    </div>
+    <div class="scroll-down">↓</div>
+  </section>
+
+  <section class="overview">
+    <div class="container">
+      <div class="overview-grid">
+        <div class="overview-text">
+          <h2>نبذة عن المحافظة</h2>
+          <div class="divider"></div>
+          <p>تقع محافظة حقل في أقصى الشمال الغربي من المملكة العربية السعودية على الساحل الشمالي الشرقي لخليج العقبة، وتبعد عن مدينة العقبة الأردنية نحو 30 كيلومتراً جنوباً.</p>
+          <p>تتميز حقل بموقعها الاستراتيجي الفريد الذي يُطل على ثلاث دول مجاورة هي الأردن شمالاً وفلسطين من جهة الشمال الغربي ومصر عبر خليج العقبة، مما يمنحها أهمية جيوسياسية بالغة.</p>
+          <p>تحظى المحافظة بأهمية تاريخية خاصة، إذ ورد ذكرها كمحطة أساسية على درب الحج المصري قديماً. وتتوفر فيها شواطئ طبيعية وشعاب مرجانية وجبال خلابة تجعلها وجهة سياحية متميزة.</p>
+        </div>
+        <div class="overview-info">
+          <div class="info-card">
+            <h3>معلومات سريعة</h3>
+            <ul class="info-list">
+              <li><span class="info-icon">📍</span><span><strong>الموقع:</strong> أقصى شمال غرب المملكة</span></li>
+              <li><span class="info-icon">🌊</span><span><strong>الساحل:</strong> خليج العقبة</span></li>
+              <li><span class="info-icon">🗺️</span><span><strong>الحدود:</strong> الأردن وفلسطين ومصر</span></li>
+              <li><span class="info-icon">🏔️</span><span><strong>الطبيعة:</strong> جبال وشواطئ وشعاب</span></li>
+              <li><span class="info-icon">📏</span><span><strong>من العقبة:</strong> 30 كم جنوباً</span></li>
+              <li><span class="info-icon">🌡️</span><span><strong>المناخ:</strong> ساحلي معتدل</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="landmarks">
+    <div class="container">
+      <h2 class="section-title">أبرز المعالم السياحية</h2>
+      <div class="divider center"></div>
+      <div class="landmarks-grid" id="landmarksGrid"></div>
+    </div>
+  </section>
+
+  <section class="interactive">
+    <div class="container">
+      <h2 class="section-title">استكشف حقل</h2>
+      <div class="divider center"></div>
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="history">التاريخ</button>
+        <button class="tab-btn" data-tab="tourism">السياحة</button>
+        <button class="tab-btn" data-tab="nature">الطبيعة</button>
+        <button class="tab-btn" data-tab="location">الموقع</button>
+      </div>
+      <div class="tab-content" id="tabContent"></div>
+    </div>
+  </section>
+
+  <section class="gallery">
+    <div class="container">
+      <h2 class="section-title">معرض حقل</h2>
+      <div class="divider center"></div>
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>محافظة حقل — منطقة تبوك، المملكة العربية السعودية</p>
+      <a href="../index.html" class="footer-back">العودة للصفحة الرئيسية →</a>
+    </div>
+  </footer>
+
+  <script src="haql.js"></script>
+</body>
+</html>
